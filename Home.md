@@ -1,4 +1,8 @@
 [TOC]
+#### Rate and Points
+Rate là lãi suất phải trả theo tháng tính bằng %
+Points là chi phí ban đầu phải trả. 1 point tương ứng với 1%.
+Nếu mua nhiều point thì lãi suất sẽ tốt hơn. Nếu bán point thì lãi suất cao hơn. Sơ sơ là vại đóa.
 
 #### Rate Lock
 Khóa lãi suất lại trong một thời gian từ 30-60 ngày để chờ khách hàng tiến hành thủ tục vay vốn. Tránh việc đang làm thủ tục mà lãi suất tăng gấp đôi ^^. Tùy theo người cho vay mà có thể lock được lãi suất và lock cả chi phí tiến hành vay vốn.
