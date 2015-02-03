@@ -1,4 +1,6 @@
-[TOC]
+#### Mortgage
+(n) Thế chấp - khoản vay thế chấp.
+
 #### Rate and Points
 Rate là lãi suất phải trả theo tháng tính bằng %
 Points là chi phí ban đầu phải trả. 1 point tương ứng với 1%.
