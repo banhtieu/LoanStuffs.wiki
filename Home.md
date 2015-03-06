@@ -19,6 +19,13 @@ Bảng lưu lãi suất của ngân hàng, thường được update theo từng
 #### SRP - Service Release Premium 
 Số tiền mà nhà đầu tư trả cho người môi giới khoản vay.
 
-#### 
+#### Corporate Group
+Để dễ quản lí các Seller thì nhà đầu tư sẽ chia các Seller thành các Corporate Group.
+
+#### Pricing Group
+Là chính sách giá áp dụng cho các Corporate Group hoặc Seller. 
+Chính sách giá có thể được gán trực tiếp cho Seller hoặc thông qua Corporate Group.
+Investor sẽ upload RateSheet lên cho từng PricingGroup. 
+RateSheet sẽ được update 
 
 
